@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Money_Manager</string>
+    <string name="money_manager">Money Manager</string>
+    <string name="loading">Loading</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="intro_screen_title1">Earn Smartly</string>
+    <string name="intro_screen_text1">Explore different income streams\ntailed for you.</string>
+    <string name="intro_screen_title2"><![CDATA[Track & Save]]></string>
+    <string name="intro_screen_text2"><![CDATA[Monitor your earnings & set \nsavings goals.]]></string>
+    <string name="intro_screen_title3">Grow Your Wealth</string>
+    <string name="intro_screen_text3"><![CDATA[Learn & Invest weekly to \nmaximize your income.]]></string>
+</resources>

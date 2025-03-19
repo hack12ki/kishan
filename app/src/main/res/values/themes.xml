@@ -1,0 +1,52 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Money_Manager" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:forceDarkAllowed" tools:ignore="NewApi">false</item>
+
+        <item name="android:statusBarColor">@color/white</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimary</item>
+        <item name="android:navigationBarColor">@color/background</item>
+        <item name="android:windowLightNavigationBar" tools:ignore="NewApi">true</item>
+    </style>
+
+    <style name="Theme.Money_Manager" parent="Base.Theme.Money_Manager" />
+
+
+
+    <style name="editTextBlue" parent="Base.Theme.Money_Manager" >
+        <item name="colorControlActivated">@color/colorPrimary</item>
+    </style>
+    <style name="editTextOrange" parent="Base.Theme.Money_Manager" >
+        <item name="colorControlActivated">@color/orange</item>
+    </style>
+    <style name="editTextBlack" parent="Base.Theme.Money_Manager" >
+        <item name="colorControlActivated">@color/orange</item>
+    </style>
+
+
+    <style name="CustomDialog" parent="Theme.MaterialComponents.Light.Dialog">
+        <!-- Background color -->
+        <item name="android:windowBackground">@color/background</item>
+        <!-- Primary color -->
+        <item name="android:colorPrimary">@color/colorPrimary</item>
+        <!-- Accent color (highlighted date) -->
+        <item name="android:colorAccent">@color/offBlack</item>
+        <!-- Text color -->
+        <item name="android:textColorPrimary">@color/offBlack</item>
+        <item name="colorSecondary">@color/blue</item>
+
+        <item name="android:buttonBarButtonStyle">@style/CustomDialogButton</item>
+    </style>
+    <style name="CustomDialogButton" parent="Widget.MaterialComponents.Button.TextButton">
+        <item name="android:textColor">@color/offBlack</item>
+        <item name="fontFamily">@font/lato_bold</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="PopupMenu" parent="Widget.AppCompat.Light.PopupMenu">
+        <item name="android:popupBackground">@color/background</item>
+    </style>
+
+</resources>

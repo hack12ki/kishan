@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="?actionBarSize"
+        android:paddingHorizontal="@dimen/_15sdp">
+
+        <ImageView
+            android:id="@+id/imgBackArrow"
+            android:layout_width="@dimen/_25sdp"
+            android:layout_height="@dimen/_25sdp"
+            android:padding="@dimen/_5sdp"
+            android:src="@drawable/back_arrow"
+            app:tint="@color/black"
+            android:layout_centerVertical="true"/>
+        <TextView
+            android:id="@+id/txtActionBarTitle"
+            android:layout_toEndOf="@+id/imgBackArrow"
+            android:layout_marginStart="@dimen/_5sdp"
+            android:layout_centerVertical="true"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Title"
+            android:textSize="@dimen/_15sdp"
+            android:textColor="@color/black"
+            android:fontFamily="@font/lato_black"/>
+
+        <ImageView
+            android:id="@+id/imgActionBarEnd1"
+            android:layout_width="@dimen/_25sdp"
+            android:layout_height="@dimen/_25sdp"
+            android:padding="@dimen/_5sdp"
+            android:layout_alignParentEnd="true"
+            android:src="@drawable/more_accounts"
+            android:layout_centerVertical="true"/>
+
+        <ImageView
+            android:id="@+id/imgActionBarEnd2"
+            android:layout_toStartOf="@+id/imgActionBarEnd1"
+            android:layout_width="@dimen/_25sdp"
+            android:layout_height="@dimen/_25sdp"
+            android:layout_marginEnd="@dimen/_12sdp"
+            android:padding="@dimen/_5sdp"
+            android:src="@drawable/more_accounts"
+            android:layout_centerVertical="true"/>
+    </RelativeLayout>
+
+    <View
+        android:id="@+id/lineActionBar"
+        android:layout_width="match_parent"
+        android:layout_height="0.7dp"
+        android:background="@color/stroke"/>
+
+</LinearLayout>

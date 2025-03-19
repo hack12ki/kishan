@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="repeatItems">
+        <item>Nothing</item>
+        <item>Every Day</item>
+        <item>Weekdays</item>
+        <item>Weekend</item>
+        <item>Every Week</item>
+        <item>Every 2 weeks</item>
+        <item>Every 4 weeks</item>
+        <item>Every Months</item>
+        <item>The end of the month</item>
+        <item>Every 2 Months</item>
+        <item>Every 3 Months</item>
+        <item>Every 4 Months</item>
+        <item>Every 6 Months</item>
+        <item>Annually</item>
+    </string-array>
+
+</resources>

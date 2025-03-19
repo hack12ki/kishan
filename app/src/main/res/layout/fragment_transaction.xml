@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".Fragment.TransactionFragment"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:id="@+id/rlActionBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="@dimen/_5sdp">
+        <TextView
+            android:id="@+id/txtMonthYear"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="@dimen/_20sdp"
+            android:textSize="@dimen/_11sdp"
+            android:fontFamily="@font/lato_regular"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:text="JAN 2025"/>
+        <ImageView
+            android:layout_toStartOf="@+id/imgSearch"
+            android:id="@+id/imgBookmarks"
+            android:layout_width="@dimen/_25sdp"
+            android:layout_height="@dimen/_25sdp"
+            android:padding="@dimen/_5sdp"
+            android:layout_marginEnd="@dimen/_10sdp"
+            android:contentDescription="Bookmark"
+            android:src="@drawable/bookmark"/>
+        <ImageView
+            android:layout_toStartOf="@+id/imgFilter"
+            android:id="@+id/imgSearch"
+            android:layout_width="@dimen/_25sdp"
+            android:layout_height="@dimen/_25sdp"
+            android:padding="@dimen/_5sdp"
+            android:contentDescription="Search"
+            android:layout_marginEnd="@dimen/_10sdp"
+            android:src="@drawable/serach"/>
+        <ImageView
+            android:id="@+id/imgFilter"
+            android:layout_alignParentEnd="true"
+            android:layout_width="@dimen/_25sdp"
+            android:layout_height="@dimen/_25sdp"
+            android:padding="@dimen/_5sdp"
+            android:contentDescription="Filter"
+            android:layout_marginEnd="@dimen/_10sdp"
+            android:src="@drawable/filter"/>
+    </RelativeLayout>
+
+    <LinearLayout
+        android:id="@+id/tabLayout"
+        android:layout_below="@+id/rlActionBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:id="@+id/tabItemDaily"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/txtTabItemDaily"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:paddingVertical="@dimen/_8sdp"
+                android:text="Daily"
+                android:fontFamily="@font/lato_regular"
+                android:textStyle="bold"
+                android:textSize="@dimen/_12sdp"
+                android:textColor="@color/black"
+                android:gravity="center"/>
+
+            <View
+                android:id="@+id/llTabItemDaily"
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/blue"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/tabItemCalendar"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/txtTabItemCalendar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:paddingVertical="@dimen/_8sdp"
+                android:text="Calendar"
+                android:fontFamily="@font/lato_regular"
+                android:textStyle="bold"
+                android:textSize="@dimen/_12sdp"
+                android:textColor="@color/stroke"
+                android:gravity="center"/>
+
+            <View
+                android:id="@+id/llTabItemCalendar"
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/stroke"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/tabItemMonthly"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/txtTabItemMonthly"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:paddingVertical="@dimen/_8sdp"
+                android:text="Monthly"
+                android:fontFamily="@font/lato_regular"
+                android:textStyle="bold"
+                android:textSize="@dimen/_12sdp"
+                android:textColor="@color/stroke"
+                android:gravity="center"/>
+
+            <View
+                android:id="@+id/llTabItemMonthly"
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/stroke"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/tabItemTotal"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/txtTabItemTotal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:paddingVertical="@dimen/_8sdp"
+                android:text="Total"
+                android:fontFamily="@font/lato_regular"
+                android:textStyle="bold"
+                android:textSize="@dimen/_12sdp"
+                android:textColor="@color/stroke"
+                android:gravity="center"/>
+
+            <View
+                android:id="@+id/llTabItemTotal"
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/stroke"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/tabItemNote"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/txtTabItemNote"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:paddingVertical="@dimen/_8sdp"
+                android:text="Note"
+                android:fontFamily="@font/lato_regular"
+                android:textStyle="bold"
+                android:textSize="@dimen/_12sdp"
+                android:textColor="@color/stroke"
+                android:gravity="center"/>
+
+            <View
+                android:id="@+id/llTabItemNote"
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/stroke"/>
+
+        </LinearLayout>
+
+
+
+
+<!--        <TextView-->
+<!--            android:id="@+id/tabItemCalendar"-->
+<!--            android:layout_width="0dp"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_weight="1"-->
+<!--            android:paddingVertical="@dimen/_5sdp"-->
+<!--            android:text="Calendar"-->
+<!--            android:fontFamily="@font/lato_regular"-->
+<!--            android:textStyle="bold"-->
+<!--            android:textSize="@dimen/_12sdp"-->
+<!--            android:textColor="@color/stroke"-->
+<!--            android:gravity="center"/>-->
+
+<!--        <TextView-->
+<!--            android:id="@+id/tabItemMonthly"-->
+<!--            android:layout_width="0dp"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_weight="1"-->
+<!--            android:paddingVertical="@dimen/_5sdp"-->
+<!--            android:text="Monthly"-->
+<!--            android:fontFamily="@font/lato_regular"-->
+<!--            android:textStyle="bold"-->
+<!--            android:textSize="@dimen/_12sdp"-->
+<!--            android:textColor="@color/stroke"-->
+<!--            android:gravity="center"/>-->
+
+<!--        <TextView-->
+<!--            android:id="@+id/tabItemTotal"-->
+<!--            android:layout_width="0dp"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_weight="1"-->
+<!--            android:paddingVertical="@dimen/_5sdp"-->
+<!--            android:text="Total"-->
+<!--            android:fontFamily="@font/lato_regular"-->
+<!--            android:textStyle="bold"-->
+<!--            android:textSize="@dimen/_12sdp"-->
+<!--            android:textColor="@color/stroke"-->
+<!--            android:gravity="center"/>-->
+
+<!--        <TextView-->
+<!--            android:id="@+id/tabItemNote"-->
+<!--            android:layout_width="0dp"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_weight="1"-->
+<!--            android:paddingVertical="@dimen/_5sdp"-->
+<!--            android:text="Note"-->
+<!--            android:fontFamily="@font/lato_regular"-->
+<!--            android:textStyle="bold"-->
+<!--            android:textSize="@dimen/_12sdp"-->
+<!--            android:textColor="@color/stroke"-->
+<!--            android:gravity="center"/>-->
+
+    </LinearLayout>
+
+<!--    <com.google.android.material.tabs.TabLayout-->
+<!--        android:id="@+id/tabLayout"-->
+<!--        android:layout_below="@+id/rlActionBar"-->
+<!--        android:background="@color/white"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content">-->
+
+<!--        <com.google.android.material.tabs.TabItem-->
+<!--            android:id="@+id/tbItemDaily"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="Daily"/>-->
+
+<!--        <com.google.android.material.tabs.TabItem-->
+<!--            android:id="@+id/tbItemCalender"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="Calender"/>-->
+
+<!--        <com.google.android.material.tabs.TabItem-->
+<!--            android:id="@+id/tbItemMonthly"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="Monthly"/>-->
+
+<!--        <com.google.android.material.tabs.TabItem-->
+<!--            android:id="@+id/tbItemTotal"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="Total"/>-->
+
+<!--        <com.google.android.material.tabs.TabItem-->
+<!--            android:id="@+id/tbItemNote"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="Note"/>-->
+
+<!--    </com.google.android.material.tabs.TabLayout>-->
+
+    <View
+        android:layout_below="@id/tabLayout"
+        android:layout_width="match_parent"
+        android:layout_height="0.7dp"
+        android:background="@color/stroke"/>
+
+    <LinearLayout
+        android:id="@+id/rlTotals"
+        android:layout_below="@+id/tabLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:padding="@dimen/_7sdp"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/lato_regular"
+                android:textSize="@dimen/_11sdp"
+                android:textColor="@color/black"
+                android:text="Income"/>
+
+            <TextView
+                android:id="@+id/txtIncome"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:autoSizeTextType="uniform"
+                android:gravity="center"
+                android:autoSizeMinTextSize="@dimen/_5sdp"
+                android:autoSizeMaxTextSize="@dimen/_11sdp"
+                android:text="0.00"
+                android:maxLines="1"
+                android:layout_marginTop="@dimen/_1sdp"
+                android:textSize="@dimen/_11sdp"
+                android:fontFamily="@font/lato_regular"
+                android:textColor="@color/green"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:padding="@dimen/_7sdp"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/lato_regular"
+                android:textSize="@dimen/_11sdp"
+                android:textColor="@color/black"
+                android:text="Expenses"/>
+
+            <TextView
+                android:id="@+id/txtExpense"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:autoSizeTextType="uniform"
+                android:gravity="center"
+                android:autoSizeMinTextSize="@dimen/_5sdp"
+                android:autoSizeMaxTextSize="@dimen/_11sdp"
+                android:text="0.00"
+                android:maxLines="1"
+                android:layout_marginTop="@dimen/_1sdp"
+                android:textSize="@dimen/_11sdp"
+                android:fontFamily="@font/lato_regular"
+                android:textColor="@color/orange"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:padding="@dimen/_7sdp"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/lato_regular"
+                android:textSize="@dimen/_11sdp"
+                android:textColor="@color/black"
+                android:text="Total"/>
+
+            <TextView
+                android:id="@+id/txtTotal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:autoSizeTextType="uniform"
+                android:gravity="center"
+                android:autoSizeMinTextSize="@dimen/_5sdp"
+                android:autoSizeMaxTextSize="@dimen/_11sdp"
+                android:layout_marginTop="@dimen/_1sdp"
+                android:textSize="@dimen/_11sdp"
+                android:maxLines="1"
+                android:textColor="@color/black"
+                android:fontFamily="@font/lato_regular"
+                android:text="0.00"/>
+
+        </LinearLayout>
+    </LinearLayout>
+
+    <androidx.viewpager.widget.ViewPager
+        android:id="@+id/viewPager"
+        android:layout_below="@+id/rlTotals"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/background"/>
+
+    <ImageView
+        android:id="@+id/imgAdd"
+        android:layout_width="@dimen/_40sdp"
+        android:layout_height="@dimen/_40sdp"
+        android:src="@drawable/add"
+        android:layout_marginEnd="@dimen/_15sdp"
+        android:layout_marginBottom="@dimen/_15sdp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"/>
+
+
+</RelativeLayout>
