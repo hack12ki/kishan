@@ -10,13 +10,121 @@
     android:orientation="vertical"
     android:background="@color/background">
 
-    <LinearLayout
+    <RelativeLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:background="@color/white">
-
         <include layout="@layout/action_bar"/>
-    </LinearLayout>
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/rlSubCategory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:visibility="gone">
+
+        <RelativeLayout
+            android:id="@+id/rlSubs"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/txtSubCategory"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="@dimen/_15sdp"
+                android:text="Subcategory"
+                android:textSize="@dimen/_13sdp"
+                android:fontFamily="@font/lato_bold"
+                android:textColor="@color/black"/>
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/switchSubCategory"
+                android:layout_width="@dimen/_40sdp"
+                android:layout_height="@dimen/_25sdp"
+                android:layout_centerVertical="true"
+                android:layout_marginEnd="@dimen/_10sdp"
+                android:layout_marginVertical="@dimen/_7sdp"
+                android:padding="@dimen/_5sdp"
+                app:thumbTint="@color/white"
+                app:trackTint="@color/grey"
+                android:layout_alignParentEnd="true"/>
+        </RelativeLayout>
+
+        <View
+            android:id="@+id/line1"
+            android:layout_below="@id/rlSubs"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/stroke"/>
+        <View
+            android:id="@+id/line2"
+            android:layout_below="@id/line1"
+            android:layout_width="match_parent"
+            android:layout_height="9dp"
+            android:background="@color/background"/>
+        <View
+            android:id="@+id/line3"
+            android:layout_below="@id/line2"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/stroke"/>
+    </RelativeLayout>
+    <RelativeLayout
+        android:id="@+id/rlReflect"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:visibility="gone">
+
+        <RelativeLayout
+            android:id="@+id/rltime"
+            android:layout_width="match_parent"
+            android:paddingVertical="@dimen/_3sdp"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="@dimen/_15sdp"
+                android:text="Timing of reflection"
+                android:textSize="@dimen/_13sdp"
+                android:fontFamily="@font/lato_bold"
+                android:textColor="@color/black"/>
+
+            <ImageView
+                android:id="@+id/imgMore"
+                android:layout_width="@dimen/_35sdp"
+                android:layout_height="@dimen/_35sdp"
+                android:layout_alignParentEnd="true"
+                android:padding="@dimen/_11sdp"
+                android:layout_centerVertical="true"
+                android:src="@drawable/more_right_arrow"/>
+
+            <TextView
+                android:id="@+id/txtReflect"
+                android:layout_width="@dimen/_100sdp"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_toStartOf="@+id/imgMore"
+                android:gravity="end"
+                android:text="On the first day of every month"
+                android:textSize="@dimen/_11sdp"
+                android:fontFamily="@font/lato_regular"
+                android:textStyle="bold"
+                android:textColor="@color/blue"/>
+        </RelativeLayout>
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/rlNoData"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <include layout="@layout/layout_no_data"/>
+    </RelativeLayout>
 
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/recyclerView"

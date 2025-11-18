@@ -12,170 +12,177 @@
         android:id="@+id/actionBar"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginBottom="@dimen/_5sdp">
+        android:layout_marginBottom="@dimen/_5sdp"
+        android:background="@color/white">
 
         <include layout="@layout/action_bar" />
     </LinearLayout>
 
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="vertical"
+    <ScrollView
         android:layout_below="@+id/actionBar"
-        android:layout_marginHorizontal="@dimen/_12sdp">
-
-        <RelativeLayout
-            android:id="@+id/rlConfiguration"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        
+        <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:background="@drawable/rectangle_border_stroke_3sdp"
-            android:layout_marginTop="@dimen/_12sdp"
-            android:focusable="true"
-            android:foreground="?attr/selectableItemBackground"
-            android:clickable="true"
-            android:padding="@dimen/_7sdp">
-            <ImageView
-                android:id="@+id/imgConfiguration"
-                android:layout_width="@dimen/_30sdp"
-                android:layout_height="@dimen/_30sdp"
-                android:padding="@dimen/_6sdp"
-                android:layout_centerVertical="true"
-                android:src="@drawable/more_configuration"/>
-
-            <TextView
-                android:layout_centerVertical="true"
-                android:layout_toEndOf="@+id/imgConfiguration"
-                android:layout_width="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginHorizontal="@dimen/_12sdp">
+    
+            <RelativeLayout
+                android:id="@+id/rlConfiguration"
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Configuration"
-                android:textColor="@color/black"
-                android:layout_marginStart="@dimen/_5sdp"
-                android:fontFamily="@font/lato_bold"
-                android:textSize="@dimen/_14sdp"/>
-
-            <ImageView
-                android:layout_width="@dimen/_20sdp"
-                android:layout_height="@dimen/_20sdp"
-                android:padding="@dimen/_3sdp"
-                android:src="@drawable/more_right_arrow"
-                android:layout_centerVertical="true"
-                android:layout_alignParentEnd="true"/>
-        </RelativeLayout>
-
-        <RelativeLayout
-            android:id="@+id/rlAccounts"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:background="@drawable/rectangle_border_stroke_3sdp"
-            android:focusable="true"
-            android:foreground="?attr/selectableItemBackground"
-            android:clickable="true"
-            android:layout_marginTop="@dimen/_12sdp"
-            android:padding="@dimen/_7sdp">
-            <ImageView
-                android:id="@+id/imgAccounts"
-                android:layout_width="@dimen/_30sdp"
-                android:layout_height="@dimen/_30sdp"
-                android:padding="@dimen/_6sdp"
-                android:layout_centerVertical="true"
-                android:src="@drawable/more_accounts"/>
-
-            <TextView
-                android:layout_centerVertical="true"
-                android:layout_toEndOf="@+id/imgAccounts"
-                android:layout_width="wrap_content"
+                android:background="@drawable/box_background"
+                android:layout_marginTop="@dimen/_12sdp"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackground"
+                android:clickable="true"
+                android:padding="@dimen/_7sdp">
+                <ImageView
+                    android:id="@+id/imgConfiguration"
+                    android:layout_width="@dimen/_30sdp"
+                    android:layout_height="@dimen/_30sdp"
+                    android:padding="@dimen/_6sdp"
+                    android:layout_centerVertical="true"
+                    android:src="@drawable/more_configuration"/>
+    
+                <TextView
+                    android:layout_centerVertical="true"
+                    android:layout_toEndOf="@+id/imgConfiguration"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Configuration"
+                    android:textColor="@color/black"
+                    android:layout_marginStart="@dimen/_5sdp"
+                    android:fontFamily="@font/lato_bold"
+                    android:textSize="@dimen/_14sdp"/>
+    
+                <ImageView
+                    android:layout_width="@dimen/_20sdp"
+                    android:layout_height="@dimen/_20sdp"
+                    android:padding="@dimen/_3sdp"
+                    android:src="@drawable/more_right_arrow"
+                    android:layout_centerVertical="true"
+                    android:layout_alignParentEnd="true"/>
+            </RelativeLayout>
+    
+            <RelativeLayout
+                android:id="@+id/rlAccounts"
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Accounts"
-                android:textColor="@color/black"
-                android:layout_marginStart="@dimen/_5sdp"
-                android:fontFamily="@font/lato_bold"
-                android:textSize="@dimen/_14sdp"/>
-
-            <ImageView
-                android:layout_width="@dimen/_20sdp"
-                android:layout_height="@dimen/_20sdp"
-                android:padding="@dimen/_3sdp"
-                android:src="@drawable/more_right_arrow"
-                android:layout_centerVertical="true"
-                android:layout_alignParentEnd="true"/>
-        </RelativeLayout>
-
-        <RelativeLayout
-            android:id="@+id/rlPasscode"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:background="@drawable/rectangle_border_stroke_3sdp"
-            android:focusable="true"
-            android:foreground="?attr/selectableItemBackground"
-            android:clickable="true"
-            android:layout_marginTop="@dimen/_12sdp"
-            android:padding="@dimen/_7sdp">
-            <ImageView
-                android:id="@+id/imgPasscode"
-                android:layout_width="@dimen/_30sdp"
-                android:layout_height="@dimen/_30sdp"
-                android:padding="@dimen/_6sdp"
-                android:layout_centerVertical="true"
-                android:src="@drawable/more_passcode"/>
-
-            <TextView
-                android:layout_centerVertical="true"
-                android:layout_toEndOf="@+id/imgPasscode"
-                android:layout_width="wrap_content"
+                android:background="@drawable/box_background"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackground"
+                android:clickable="true"
+                android:layout_marginTop="@dimen/_12sdp"
+                android:padding="@dimen/_7sdp">
+                <ImageView
+                    android:id="@+id/imgAccounts"
+                    android:layout_width="@dimen/_30sdp"
+                    android:layout_height="@dimen/_30sdp"
+                    android:padding="@dimen/_6sdp"
+                    android:layout_centerVertical="true"
+                    android:src="@drawable/more_accounts"/>
+    
+                <TextView
+                    android:layout_centerVertical="true"
+                    android:layout_toEndOf="@+id/imgAccounts"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Accounts"
+                    android:textColor="@color/black"
+                    android:layout_marginStart="@dimen/_5sdp"
+                    android:fontFamily="@font/lato_bold"
+                    android:textSize="@dimen/_14sdp"/>
+    
+                <ImageView
+                    android:layout_width="@dimen/_20sdp"
+                    android:layout_height="@dimen/_20sdp"
+                    android:padding="@dimen/_3sdp"
+                    android:src="@drawable/more_right_arrow"
+                    android:layout_centerVertical="true"
+                    android:layout_alignParentEnd="true"/>
+            </RelativeLayout>
+    
+            <RelativeLayout
+                android:id="@+id/rlPasscode"
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Passcode"
-                android:textColor="@color/black"
-                android:layout_marginStart="@dimen/_5sdp"
-                android:fontFamily="@font/lato_bold"
-                android:textSize="@dimen/_14sdp"/>
-
-            <ImageView
-                android:layout_width="@dimen/_20sdp"
-                android:layout_height="@dimen/_20sdp"
-                android:padding="@dimen/_3sdp"
-                android:src="@drawable/more_right_arrow"
-                android:layout_centerVertical="true"
-                android:layout_alignParentEnd="true"/>
-        </RelativeLayout>
-
-        <RelativeLayout
-            android:id="@+id/rlFeedback"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:background="@drawable/rectangle_border_stroke_3sdp"
-            android:focusable="true"
-            android:foreground="?attr/selectableItemBackground"
-            android:clickable="true"
-            android:layout_marginTop="@dimen/_12sdp"
-            android:padding="@dimen/_7sdp">
-            <ImageView
-                android:id="@+id/imgFeedback"
-                android:layout_width="@dimen/_30sdp"
-                android:layout_height="@dimen/_30sdp"
-                android:padding="@dimen/_6sdp"
-                android:layout_centerVertical="true"
-                android:src="@drawable/more_feedback"/>
-
-            <TextView
-                android:layout_centerVertical="true"
-                android:layout_toEndOf="@+id/imgFeedback"
-                android:layout_width="wrap_content"
+                android:background="@drawable/box_background"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackground"
+                android:clickable="true"
+                android:layout_marginTop="@dimen/_12sdp"
+                android:padding="@dimen/_7sdp">
+                <ImageView
+                    android:id="@+id/imgPasscode"
+                    android:layout_width="@dimen/_30sdp"
+                    android:layout_height="@dimen/_30sdp"
+                    android:padding="@dimen/_6sdp"
+                    android:layout_centerVertical="true"
+                    android:src="@drawable/more_passcode"/>
+    
+                <TextView
+                    android:layout_centerVertical="true"
+                    android:layout_toEndOf="@+id/imgPasscode"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Passcode"
+                    android:textColor="@color/black"
+                    android:layout_marginStart="@dimen/_5sdp"
+                    android:fontFamily="@font/lato_bold"
+                    android:textSize="@dimen/_14sdp"/>
+    
+                <ImageView
+                    android:layout_width="@dimen/_20sdp"
+                    android:layout_height="@dimen/_20sdp"
+                    android:padding="@dimen/_3sdp"
+                    android:src="@drawable/more_right_arrow"
+                    android:layout_centerVertical="true"
+                    android:layout_alignParentEnd="true"/>
+            </RelativeLayout>
+    
+            <RelativeLayout
+                android:id="@+id/rlFeedback"
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Feedback"
-                android:textColor="@color/black"
-                android:layout_marginStart="@dimen/_5sdp"
-                android:fontFamily="@font/lato_bold"
-                android:textSize="@dimen/_14sdp"/>
-
-            <ImageView
-                android:layout_width="@dimen/_20sdp"
-                android:layout_height="@dimen/_20sdp"
-                android:padding="@dimen/_3sdp"
-                android:src="@drawable/more_right_arrow"
-                android:layout_centerVertical="true"
-                android:layout_alignParentEnd="true"/>
-        </RelativeLayout>
-
-    </LinearLayout>
+                android:background="@drawable/box_background"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackground"
+                android:clickable="true"
+                android:layout_marginTop="@dimen/_12sdp"
+                android:padding="@dimen/_7sdp">
+                <ImageView
+                    android:id="@+id/imgFeedback"
+                    android:layout_width="@dimen/_30sdp"
+                    android:layout_height="@dimen/_30sdp"
+                    android:padding="@dimen/_6sdp"
+                    android:layout_centerVertical="true"
+                    android:src="@drawable/more_feedback"/>
+    
+                <TextView
+                    android:layout_centerVertical="true"
+                    android:layout_toEndOf="@+id/imgFeedback"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Feedback"
+                    android:textColor="@color/black"
+                    android:layout_marginStart="@dimen/_5sdp"
+                    android:fontFamily="@font/lato_bold"
+                    android:textSize="@dimen/_14sdp"/>
+    
+                <ImageView
+                    android:layout_width="@dimen/_20sdp"
+                    android:layout_height="@dimen/_20sdp"
+                    android:padding="@dimen/_3sdp"
+                    android:src="@drawable/more_right_arrow"
+                    android:layout_centerVertical="true"
+                    android:layout_alignParentEnd="true"/>
+            </RelativeLayout>
+    
+        </LinearLayout>
+    </ScrollView>
+    
 
 </RelativeLayout>

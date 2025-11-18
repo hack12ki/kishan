@@ -5,17 +5,16 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/background"
-    tools:context=".Fragment.TransDailyFragment">
+    tools:context=".Fragment.Transaction.TransDailyFragment">
 
    <include
-       layout="@layout/layout_no_data"
-       android:visibility="gone"/>
+       layout="@layout/layout_no_data"/>
 
    <androidx.recyclerview.widget.RecyclerView
        android:id="@+id/recyclerView"
        android:layout_width="match_parent"
-       android:layout_height="wrap_content"
-       android:paddingBottom="@dimen/_60sdp"
+       android:layout_height="match_parent"
+       android:paddingBottom="@dimen/_80sdp"
        android:clipToPadding="false"/>
 
 

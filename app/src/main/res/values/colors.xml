@@ -4,13 +4,25 @@
     <color name="colorPrimary">#00AFD8</color>
     <color name="colorPrimaryDark">#00AFD8</color>
     <color name="background">#F6F6F6</color>
+    <color name="darkBackground">#F0F0F0</color>
+    <color name="lightBackground">#FBFBFB</color>
+    <color name="backgroundBlack">#E6000000</color>
     <color name="offBlack">#0C0C0C</color>
+    <color name="black_50">#80000000</color>
     <color name="black">#000000</color>
     <color name="grey">#B2B2B2</color>
+    <color name="darkGrey">#969696</color>
     <color name="white">#FFFFFF</color>
     <color name="stroke">#D3D3D3</color>
     <color name="blue">#00AFD8</color>
+    <color name="blue_10">#1A00AFD8</color>
+    <color name="blue_15">#2600AFD8</color>
+    <color name="darkBlue">#006482</color>
     <color name="orange">#FF6155</color>
+    <color name="orange_10">#1AFF6155</color>
+    <color name="orange_15">#26FF6155</color>
+    <color name="red">#FF3333</color>
     <color name="green">#2AB77E</color>
+    <color name="lightGreen">#1A2AB77E</color>
     <color name="transparent">#00000000</color>
 </resources>

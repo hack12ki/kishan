@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:gravity="center">
+
+    <!-- Rounded red box -->
+    <TextView
+        android:id="@+id/tvContent"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_marker_red"
+        android:textColor="@android:color/white"
+        android:textStyle="bold"
+        android:paddingHorizontal="10dp"
+        android:paddingVertical="6dp"
+        android:textSize="12sp"
+        android:elevation="6dp"
+        android:gravity="center"
+        android:minWidth="60dp" />
+
+    <!-- Downward pointing triangle -->
+    <View
+        android:layout_width="10dp"
+        android:layout_height="6dp"
+        android:background="@drawable/bg_marker_triangle_red"
+        android:layout_gravity="center_horizontal" />
+</LinearLayout>

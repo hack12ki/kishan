@@ -4,13 +4,98 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".Fragment.TransCalendarFragment">
+    tools:context=".Fragment.Transaction.TransCalendarFragment">
 
-    <!-- TODO: Update blank fragment layout -->
-    <TextView
-        android:layout_width="wrap_content"
+    <LinearLayout
+        android:id="@+id/llDayOfWeeks"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_centerInParent="true"
-        android:text="Calendar" />
+        android:orientation="horizontal"
+        android:background="@color/background"
+        android:paddingVertical="@dimen/_2sdp">
+        <TextView
+            android:id="@+id/txtDayOfWeek1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Sun"
+            android:fontFamily="@font/lato_regular"
+            android:textSize="@dimen/_10sdp"
+            android:textColor="@color/black"
+            android:gravity="center"/>
+        <TextView
+            android:id="@+id/txtDayOfWeek2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Mon"
+            android:fontFamily="@font/lato_regular"
+            android:textSize="@dimen/_10sdp"
+            android:textColor="@color/black"
+            android:gravity="center"/>
+        <TextView
+            android:id="@+id/txtDayOfWeek3"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="tue"
+            android:fontFamily="@font/lato_regular"
+            android:textSize="@dimen/_10sdp"
+            android:textColor="@color/black"
+            android:gravity="center"/>
+        <TextView
+            android:id="@+id/txtDayOfWeek4"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Wed"
+            android:fontFamily="@font/lato_regular"
+            android:textSize="@dimen/_10sdp"
+            android:textColor="@color/black"
+            android:gravity="center"/>
+        <TextView
+            android:id="@+id/txtDayOfWeek5"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Thu"
+            android:fontFamily="@font/lato_regular"
+            android:textSize="@dimen/_10sdp"
+            android:textColor="@color/black"
+            android:gravity="center"/>
+        <TextView
+            android:id="@+id/txtDayOfWeek6"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Fri"
+            android:fontFamily="@font/lato_regular"
+            android:textSize="@dimen/_10sdp"
+            android:textColor="@color/black"
+            android:gravity="center"/>
+        <TextView
+            android:id="@+id/txtDayOfWeek7"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Sat"
+            android:fontFamily="@font/lato_regular"
+            android:textSize="@dimen/_10sdp"
+            android:textColor="@color/black"
+            android:gravity="center"/>
+    </LinearLayout>
+    <View
+        android:id="@+id/lineBelowWeeks"
+        android:layout_below="@+id/llDayOfWeeks"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/stroke"/>
+    
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerView"
+        android:layout_below="@+id/lineBelowWeeks"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+    
 
 </RelativeLayout>
